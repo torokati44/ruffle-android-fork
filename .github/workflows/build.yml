@@ -85,7 +85,8 @@ jobs:
           submodules: true
 
       - uses: actions/download-artifact@v8
-        with: # no name set, so all artifacts are downloaded
+        with:
+          pattern: native-lib-*
           path: native-libs
 
       - name: Copy native libs
@@ -158,7 +159,8 @@ jobs:
           submodules: true
 
       - uses: actions/download-artifact@v8
-        with: # no name set, so all artifacts are downloaded
+        with:
+          pattern: native-lib-*
           path: native-libs
 
       - name: Copy native libs
